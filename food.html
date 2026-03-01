@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+       <style>
+        *{
+            font-family: 'Times New Roman', Times, serif;
+            font-weight: bolder;
+        }
+        nav {
+            height: 100px;
+            display: flex;
+            border: 2px solid black;
+            justify-content: space-between;
+            align-items: center;
+            background-color: pink;
+        }
+        #logoblock,#menublock{
+            height: 100px;
+            display: flex;
+            justify-content: space-evenly;
+            align-items: center;
+        }
+        #menublock > a {
+            text-decoration: none;
+            color: black;
+        }
+        #logoblock img{
+            height: 50px;
+        }
+        #photoblock {
+            height: 85vh;
+            background-color: lightgray;
+            display: flex;
+            justify-content: space-evenly;
+            align-items: center;
+        }
+        #left,
+        #right {
+            display: flex;
+            justify-content: space-evenly;
+            align-items: center;
+            height: 500px;
+            width: 500px;
+            background-color: white;
+            border-radius: 30px;
+            box-shadow: 0px 0px 12px rgba(0, 0, 0, 0.5);
+        }
+        #photoblock img {
+            height: 500px;
+        }
+    </style>
+</head>
+<body>
+    <nav>
+        <div id="logoblock">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRxRmYX4OqLGoOrbQXe2XFcDAbNphmu7dgkdQ&s"alt=""/>
+        </div>
+        <div id="menublock" style="width: 600px">
+            <a href="">HOME</a>
+            <a href="">ABOUT</a>
+            <a href="">Location</a>
+            <a href="">CONTACT</a>
+        </div>
+    </nav>
+    <div id="photoblock">
+        <div id="left">
+        <img style="height: 200px" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR0Lj3_8eh0xYQLDhyh1pYwOF6l00mL7hIfww&s" alt=""/>
+        </div>
+        <div id="right">
+        <img style="height: 200px"
+            src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSyDcH_MxdsTsK6KMVon-Ybfa2WiT-R70ZjWw&s"alt=""/>
+        </div>
+    </div>
+</body>
+</html>

@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            font-family: Georgia, 'Times New Roman', Times, serif;
+            font-weight: bolder;
+        }
+        nav {
+            height: 100px;
+            display: flex;
+            border: 2px solid black;
+            justify-content: space-between;
+            align-items: center;
+            background-color: gold;
+        }
+        #logoblock,#menublock{
+            height: 100px;
+            display: flex;
+            justify-content: space-evenly;
+            align-items: center;
+        }
+        #menublock > a {
+            text-decoration: none;
+            color: black;
+        }
+        #logoblock img{
+            height: 50px;
+        }
+        #photoblock {
+            height: 85vh;
+            background-color: lightgray;
+            display: flex;
+            justify-content: space-evenly;
+            align-items: center;
+        }
+        #left,
+        #right {
+            display: flex;
+            justify-content: space-evenly;
+            align-items: center;
+            height: 500px;
+            width: 500px;
+            background-color: white;
+            border-radius: 30px;
+            box-shadow: 0px 0px 12px rgba(0, 0, 0, 0.5);
+        }
+        #photoblock img {
+            height: 500px;
+        }
+    </style>
+</head>
+<body>
+    <nav>
+        <div id="logoblock">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2a/Apple_Music_logo.svg/1024px-Apple_Music_logo.svg.png"alt=""/>
+        </div>
+        <div id="menublock" style="width: 600px">
+            <a href="">HOME</a>
+            <a href="">ABOUT</a>
+            <a href="">CONTACT</a>
+            <a href="">PROFILE</a>
+        </div>
+    </nav>
+    <div id="photoblock">
+        <div id="left">
+            <img style="height: 400px;" src="https://www.apple.com/v/airpods/aa/images/overview/airpods_max_black__x3byrd2venmu_large.png"alt=""/>
+        </div>
+        <div id="right">
+            <img style="height: 400px"
+            src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRY535OIWyqaRm-t0uIJlTwDIE8ZJa3kdONow&s"alt=""/>
+        </div>
+    </div>
+    
+</body>
+</html>
